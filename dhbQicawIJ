@@ -1,0 +1,6 @@
+import random
+
+answers = ["yes", "no", "maybe", "try again later", "ask again tomorrow", "definitely", "outlook not so good"]
+
+random_answer = random.choice(answers)
+print(random_answer)
